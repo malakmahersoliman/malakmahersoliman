@@ -1,7 +1,5 @@
 # Project directory
 
-A curated index of my public repositories. Featured applications have more detailed documentation; smaller repositories preserve earlier practice and coursework. This index is not a claim that all projects are complete or actively maintained.
-
 [Back to my profile](https://github.com/malakmahersoliman)
 
 ## Featured full-stack applications
