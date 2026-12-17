@@ -4,7 +4,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1026,45:1B2A6B,100:F7D774&amp;height=120&amp;section=header&amp;text=Malak%20Maher&amp;fontColor=FFFFFF&amp;fontSize=36&amp;fontAlignY=42" alt="Malak Maher — midnight blue and gold" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=18&amp;pause=1200&amp;color=D8BC70&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=660&amp;height=54&amp;lines=Software+Engineer+%7C+Backend+at+Heart" alt="Software Engineer | Backend at Heart" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=18&amp;pause=1200&amp;color=D8BC70&amp;center=true&amp;vCenter=true&amp;width=660&amp;height=54&amp;lines=Hi%2C+I'm+Malak+%E2%9C%A8;Software+Engineer+%7C+Backend+at+Heart;Curious+about+Banking+%26+FinTech;Learning+by+Building+Real+Systems" alt="Animated introduction" />
 
 *Curious minds build wonderful things.* 🌙
 
