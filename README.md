@@ -8,7 +8,8 @@
 
 *Curious minds build wonderful things.* 🌙
 
-[LinkedIn](https://www.linkedin.com/in/malakmahersoliman/) · [Email](mailto:malakmahersoliman@gmail.com)
+<a href="https://www.linkedin.com/in/malakmahersoliman/"><img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-1B2A6B?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn — Let's connect" /></a>
+<a href="mailto:malakmahersoliman@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-F7D774?style=for-the-badge&amp;logo=gmail&amp;logoColor=0B1026" alt="Email — Say hello" /></a>
 
 </div>
 
@@ -25,6 +26,11 @@ Interested in backend engineering, computer science, distributed systems, and fi
 </div>
 
 [Explore my projects](PROJECTS.md)
+
+## Selected achievements
+
+- 🥉 3rd place — Arab FinTech Challenge, Jordan · 2026
+- 🥈 2nd place — FinTech Got Talent
 
 ---
 
