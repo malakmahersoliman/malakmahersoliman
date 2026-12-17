@@ -2,6 +2,8 @@
 
 <div align="center">
 
+<img width="100%" src="./assets/night-banner.svg" alt="Midnight blue sky and golden stars" />
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=18&amp;pause=1200&amp;color=D8BC70&amp;center=true&amp;vCenter=true&amp;width=660&amp;height=44&amp;lines=Hi%2C+I'm+Malak+%E2%9C%A8;Software+Engineer+%7C+Backend+at+Heart;Curious+about+Banking+%26+FinTech;Learning+by+Building+Real+Systems" alt="Animated introduction" />
 
 <p><i>Curious minds build wonderful things.</i> 🌙</p>
